@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-size: 1rem;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    line-height: 1.8em;
+    color: #666;
+}
+
+.parallax__img__1,
+.parallax__img__2,
+.parallax__img__3 {
+    position: relative;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.parallax__img__1 {
+    background-image: url(img2/img__1.jpg);
+    min-height: 100%;
+}
+.parallax__img__2 {
+    background-image: url(img2/img__2.jpg);
+    min-height: 600px;
+}
+.parallax__img__3 {
+    background-image: url(img2/img__3.jpg);
+    min-height: 600px;
+}
+
+.parallax__text {
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    text-align: center;
+}
+
+.text__bg {
+    font-size: clamp(1rem, calc(2vw + .2rem), 3rem);
+    font-weight: 600;
+    background: hsl(219, 55%, 45%);
+    color: hsl(0, 0%, 5%);
+    letter-spacing: .5rem;
+    padding: clamp(1.3rem, 2vw, 3rem);
+}
+
+.parallax__img__2 .text__bg {
+    background: hsl(218, 23%, 21%);
+    color: hsl(35, 100%, 93%);
+}
+
+.parallax__img__3 .text__bg {
+    background: hsl(18, 94%, 67%);
+    color: hsl(218, 23%, 21%);
+}
+
+.section {
+    text-align: center;
+    padding: clamp(1rem, 2vw, 3rem);
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
